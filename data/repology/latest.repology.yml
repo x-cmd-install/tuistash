@@ -55,6 +55,17 @@
     - kristoffer.pbs@gmail.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: tuistash
+  visiblename: tuistash
+  version: 0.7.3
+  origversion: null
+  status: newest
+  summary: Terminal User Interface for Logstash
+  maintainers:
+    - kristoffer.pbs@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: tuistash
   visiblename: tuistash
