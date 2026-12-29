@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2745766,
       "digest": "sha256:508eb7aa6c26da0459456a7d28617b62a706a679bf4f92abda6aee5c2a55e4ef",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-04-10T17:31:29Z",
       "updated_at": "2026-04-10T17:31:29Z",
       "browser_download_url": "https://github.com/edmocosta/tuistash/releases/download/v0.7.3/tuistash-v0.7.3-aarch64-apple-darwin.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2997839,
       "digest": "sha256:f21416f05bd60247575f32af496b1f9e63ebf3e9a48154c3d5ec27e06f4284e7",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-04-10T17:32:13Z",
       "updated_at": "2026-04-10T17:32:14Z",
       "browser_download_url": "https://github.com/edmocosta/tuistash/releases/download/v0.7.3/tuistash-v0.7.3-aarch64-unknown-linux-musl.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 2909686,
       "digest": "sha256:dd0cd2d56a61176e604a828862bc91926ae4be705fb25c9ec463ee096da2866a",
-      "download_count": 37,
+      "download_count": 39,
       "created_at": "2026-04-10T17:31:12Z",
       "updated_at": "2026-04-10T17:31:13Z",
       "browser_download_url": "https://github.com/edmocosta/tuistash/releases/download/v0.7.3/tuistash-v0.7.3-x86_64-apple-darwin.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 2432935,
       "digest": "sha256:f309dbaf03812804b8cde8840a002c49a3e52fa0b58d08ae6f396ef5949a81ed",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-04-10T17:32:46Z",
       "updated_at": "2026-04-10T17:32:46Z",
       "browser_download_url": "https://github.com/edmocosta/tuistash/releases/download/v0.7.3/tuistash-v0.7.3-x86_64-pc-windows-msvc.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 3177212,
       "digest": "sha256:f3999288dff8df0cfb9246af3f286946c74e27debfa9aefb92bc5e7b9776b99e",
-      "download_count": 275,
+      "download_count": 280,
       "created_at": "2026-04-10T17:32:25Z",
       "updated_at": "2026-04-10T17:32:25Z",
       "browser_download_url": "https://github.com/edmocosta/tuistash/releases/download/v0.7.3/tuistash-v0.7.3-x86_64-unknown-linux-musl.tar.gz"
